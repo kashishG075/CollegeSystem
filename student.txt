@@ -1,1 +1,1 @@
-Student Management Details
+Student registration module

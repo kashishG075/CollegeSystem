@@ -1,1 +1,1 @@
-College management modules
+Student registration module
