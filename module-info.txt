@@ -1,1 +1,1 @@
-College management modules
+Attendance management module
